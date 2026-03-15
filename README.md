@@ -26,6 +26,7 @@ Integrated Apache Kafka for event-driven messaging and H2 database for storing t
 
 Clone the repository:
 git clone https://github.com/fareeha6299-cloud/jpmc-forage-midas.git
+
 Run the project:
 mvn spring-boot:run
 
